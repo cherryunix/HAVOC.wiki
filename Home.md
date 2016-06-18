@@ -1,2 +1,2 @@
-Welcome to the HAVOC wiki!
-High Availability Vision toolkit On Computer
+Welcome to the High Availability Vision toolkit On Computer(HAVOC) wiki!
+
